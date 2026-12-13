@@ -14,9 +14,13 @@ Portfolio personnel consacré au développement web et logiciel, à l’automati
 | **DiagTelio** | Assistant de diagnostic téléphonique pas à pas et préparation de signalements techniques. |
 | **AffichageDynamique** | Diffusion de contenus sur plusieurs écrans, programmation, administration centralisée, sondages et statistiques. |
 | **Taxation** | Collecte et analyse des journaux d’appels, historique, durées et statistiques multisociétés, sans calcul de coût. |
-| **CalendrierPompier** | Application web mobile collaborative pour les tournées de calendriers des sapeurs-pompiers : cartographie des zones, suivi des distributions, dons et trésorerie. |
+| **CalendrierPompier** — projet phare (en développement) | Application métier full-stack et PWA collaborative pour les amicales de sapeurs-pompiers : cartographie IGN/BAN, tournées, synchronisation différée, trésorerie, sécurité et supervision. |
 
 Les projets sont présentés sans lien vers les dépôts privés ni divulgation de données professionnelles.
+
+### Projet phare : CalendrierPompier
+
+Né d’un besoin lié à mon engagement comme sapeur-pompier volontaire, ce projet associe PHP, MariaDB, JavaScript, Leaflet, PWA, API géographiques IGN/BAN et Sodium. La fiche du portfolio présente six axes fonctionnels, les défis techniques et les solutions développées : saisie hors connexion après chargement de la campagne, synchronisation différentielle, contrôle de concurrence, chiffrement des identités des comptes, gestion financière et supervision applicative. Le projet reste en développement ; sa recette complète en conditions réelles reste à valider.
 
 ## Compétences techniques
 
@@ -55,7 +59,7 @@ Ouvrir ensuite `index.html` dans un navigateur. Aucun serveur ni gestionnaire de
 
 ## Maintenance
 
-Pour ajouter une réalisation, modifier la grille des projets dans `index.html` puis compléter le tableau JavaScript `projectData`. Veiller à faire correspondre l’attribut `data-project` de la carte à l’index de sa fiche détaillée.
+Pour ajouter une réalisation, modifier la grille des projets dans `index.html` puis compléter le tableau JavaScript `projectData`. Veiller à faire correspondre l’attribut `data-project` de la carte à l’index de sa fiche détaillée. CalendrierPompier conserve son index 6 malgré sa mise en avant en tête de grille ; ses fonctionnalités sont représentées par des paires titre/description et son étude de cas est affichée uniquement dans sa fiche.
 
 Mettre également à jour la liste des réalisations dans ce README.
 
