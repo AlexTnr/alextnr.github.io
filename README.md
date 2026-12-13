@@ -14,6 +14,7 @@ Portfolio personnel consacré au développement web et logiciel, à l’automati
 | **DiagTelio** | Assistant de diagnostic téléphonique pas à pas et préparation de signalements techniques. |
 | **AffichageDynamique** | Diffusion de contenus sur plusieurs écrans, programmation, administration centralisée, sondages et statistiques. |
 | **Taxation** | Collecte et analyse des journaux d’appels, historique, durées et statistiques multisociétés, sans calcul de coût. |
+| **CalendrierPompier** | Application web mobile collaborative pour les tournées de calendriers des sapeurs-pompiers : cartographie des zones, suivi des distributions, dons et trésorerie. |
 
 Les projets sont présentés sans lien vers les dépôts privés ni divulgation de données professionnelles.
 
